@@ -1,4 +1,4 @@
-# 🪢 Hangman
+# Hangman
 
 **The classic word-guessing game in your terminal, with three themes and vowel hints.**
 
